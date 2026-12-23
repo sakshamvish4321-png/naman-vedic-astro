@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 600" width="1280" height="600" role="img" aria-label="Vedic Jyotish & Cosmic Clarity">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B1B3A"/>
+      <stop offset="100%" stop-color="#2C2654"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="600" fill="url(#bg)"/>
+  <circle cx="640" cy="276" r="276" fill="url(#halo)"/>
+  <rect x="18" y="18" width="1244" height="564" rx="20" fill="none" stroke="#FFB300" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="1228" height="548" rx="15" fill="none" stroke="#FFB300" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+      <circle cx="960" cy="300" r="240" fill="none" stroke="#FFB300" stroke-opacity="0.28" stroke-width="2"/>
+      <circle cx="960" cy="300" r="190" fill="none" stroke="#FFB300" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="8 8"/>
+      <circle cx="960" cy="300" r="96" fill="#FFB300" fill-opacity="0.12" stroke="#FFB300" stroke-width="2.5"/>
+      <text x="960" y="330" text-anchor="middle" font-family="'Noto Sans Devanagari', Georgia, serif" font-size="112" font-weight="700" fill="#FFD54F">ॐ</text>
+      <circle cx="720" cy="140" r="3" fill="#FFD54F" opacity="0.7"/>
+      <circle cx="820" cy="480" r="4" fill="#4DD0E1" opacity="0.65"/>
+      <circle cx="1140" cy="160" r="3.5" fill="#FFD54F" opacity="0.8"/>
+      <circle cx="1090" cy="450" r="2.5" fill="#FFFFFF" opacity="0.5"/>
+    
+</svg>

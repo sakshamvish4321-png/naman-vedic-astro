@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Shree Ganesh">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#FFF1D6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="276" r="276" fill="url(#halo)"/>
+  <rect x="18" y="18" width="764" height="564" rx="20" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="748" height="548" rx="15" fill="none" stroke="#FF9800" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+      
+    <circle cx="400" cy="290" r="205" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.6"/>
+    <circle cx="400" cy="290" r="168.1" fill="none" stroke="#FF9800" stroke-opacity="0.2" stroke-width="1"/>
+    <circle cx="580.4" cy="290.0" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="566.7" cy="359.0" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="527.6" cy="417.6" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="469.0" cy="456.7" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="400.0" cy="470.4" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="331.0" cy="456.7" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="272.4" cy="417.6" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="233.3" cy="359.0" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="219.6" cy="290.0" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="233.3" cy="221.0" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="272.4" cy="162.4" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="331.0" cy="123.3" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="400.0" cy="109.6" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="469.0" cy="123.3" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="527.6" cy="162.4" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="566.7" cy="221.0" r="18.4" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/>
+  
+      <circle cx="400" cy="285" r="142" fill="#FFF3D6" stroke="url(#gold)" stroke-width="3"/>
+      <path d="M400 175 C360 175, 340 210, 345 245 C315 230, 290 250, 295 285 C300 315, 330 325, 355 310 C362 345, 392 360, 412 390 C425 408, 452 400, 448 378 C442 355, 415 350, 412 320 C442 328, 495 322, 505 285 C512 250, 488 230, 455 245 C460 210, 440 175, 400 175 Z" fill="url(#gold)" stroke="#A65E00" stroke-width="2.5"/>
+      <path d="M372 175 L400 132 L428 175 Z" fill="#D32F2F"/>
+      <circle cx="400" cy="222" r="5" fill="#B71C1C"/>
+      <text x="400" y="476" text-anchor="middle" font-family="'Noto Sans Devanagari', Georgia, serif" font-size="26" font-weight="700" fill="#1B1B3A">श्री गणेशाय नमः</text>
+    
+</svg>

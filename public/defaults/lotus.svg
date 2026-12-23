@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Sacred Lotus">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#FFF1D6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="276" r="276" fill="url(#halo)"/>
+  <rect x="18" y="18" width="764" height="564" rx="20" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="748" height="548" rx="15" fill="none" stroke="#FF9800" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+      
+    <circle cx="400" cy="305" r="190" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.6"/>
+    <circle cx="400" cy="305" r="155.79999999999998" fill="none" stroke="#FF9800" stroke-opacity="0.2" stroke-width="1"/>
+    <circle cx="567.2" cy="305.0" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="554.5" cy="369.0" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="518.2" cy="423.2" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="464.0" cy="459.5" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="400.0" cy="472.2" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="336.0" cy="459.5" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="281.8" cy="423.2" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="245.5" cy="369.0" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="232.8" cy="305.0" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="245.5" cy="241.0" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="281.8" cy="186.8" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="336.0" cy="150.5" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="400.0" cy="137.8" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="464.0" cy="150.5" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="518.2" cy="186.8" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="554.5" cy="241.0" r="17.1" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/>
+  
+      <ellipse cx="400" cy="260" rx="34" ry="96" transform="rotate(-60 400 355)" fill="#F8BBD0" stroke="#C2185B" stroke-width="2" opacity="0.9"/><ellipse cx="400" cy="260" rx="34" ry="96" transform="rotate(-35 400 355)" fill="#F8BBD0" stroke="#C2185B" stroke-width="2" opacity="0.9"/><ellipse cx="400" cy="260" rx="34" ry="96" transform="rotate(-12 400 355)" fill="#F8BBD0" stroke="#C2185B" stroke-width="2" opacity="0.9"/><ellipse cx="400" cy="260" rx="34" ry="96" transform="rotate(12 400 355)" fill="#F8BBD0" stroke="#C2185B" stroke-width="2" opacity="0.9"/><ellipse cx="400" cy="260" rx="34" ry="96" transform="rotate(35 400 355)" fill="#F8BBD0" stroke="#C2185B" stroke-width="2" opacity="0.9"/><ellipse cx="400" cy="260" rx="34" ry="96" transform="rotate(60 400 355)" fill="#F8BBD0" stroke="#C2185B" stroke-width="2" opacity="0.9"/>
+      <ellipse cx="400" cy="252" rx="30" ry="102" fill="#FCE4EC" stroke="#C2185B" stroke-width="2"/>
+      <ellipse cx="400" cy="365" rx="145" ry="22" fill="#2E7D32" opacity="0.72"/>
+      <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#1B1B3A" opacity="0.82">Purity &amp; Harmony</text>
+    
+</svg>

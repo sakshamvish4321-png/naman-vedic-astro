@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-server
+.next
+.env
+.env.local
+.env.*.local
+dev.db
+dev.db-journal
+dev.db-wal
+dev.db-shm
+public/uploads/*
+!public/uploads/.gitkeep
+*.log
+server.pid
+.DS_Store

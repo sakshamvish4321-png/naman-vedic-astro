@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Mangal Kalash">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#FFF1D6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="276" r="276" fill="url(#halo)"/>
+  <rect x="18" y="18" width="764" height="564" rx="20" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="748" height="548" rx="15" fill="none" stroke="#FF9800" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+      
+    <circle cx="400" cy="295" r="195" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.6"/>
+    <circle cx="400" cy="295" r="159.89999999999998" fill="none" stroke="#FF9800" stroke-opacity="0.2" stroke-width="1"/>
+    <circle cx="571.6" cy="295.0" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="558.5" cy="360.7" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="521.3" cy="416.3" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="465.7" cy="453.5" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="400.0" cy="466.6" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="334.3" cy="453.5" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="278.7" cy="416.3" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="241.5" cy="360.7" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="228.4" cy="295.0" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="241.5" cy="229.3" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="278.7" cy="173.7" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="334.3" cy="136.5" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="400.0" cy="123.4" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="465.7" cy="136.5" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="521.3" cy="173.7" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="558.5" cy="229.3" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/>
+  
+      <ellipse cx="340" cy="215" rx="46" ry="18" transform="rotate(-38 340 215)" fill="#2E7D32"/>
+      <ellipse cx="460" cy="215" rx="46" ry="18" transform="rotate(38 460 215)" fill="#2E7D32"/>
+      <ellipse cx="365" cy="195" rx="38" ry="15" transform="rotate(-62 365 195)" fill="#43A047"/>
+      <ellipse cx="435" cy="195" rx="38" ry="15" transform="rotate(62 435 195)" fill="#43A047"/>
+      <circle cx="400" cy="182" r="46" fill="#8D5524" stroke="#5D3614" stroke-width="2.5"/>
+      <path d="M350 238 L450 238 L434 270 Q515 305 495 390 Q475 450 400 452 Q325 450 305 390 Q285 305 366 270 Z" fill="url(#gold)" stroke="#9E6200" stroke-width="2.5"/>
+      <rect x="342" y="232" width="116" height="14" rx="7" fill="#C77800"/>
+      <path d="M375 335 h50 M400 310 v50 M375 310 v25 M425 360 v-25 M400 310 h25 M400 360 h-25" stroke="#B71C1C" stroke-width="5" stroke-linecap="round"/>
+      <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#1B1B3A" opacity="0.82">Mangal Kalash</text>
+    
+</svg>

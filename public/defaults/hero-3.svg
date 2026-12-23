@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 600" width="1280" height="600" role="img" aria-label="Certified Gemstones & Rudraksha">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1FAFB"/>
+      <stop offset="100%" stop-color="#FFF6E5"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="600" fill="url(#bg)"/>
+  <circle cx="640" cy="276" r="276" fill="url(#halo)"/>
+  <rect x="18" y="18" width="1244" height="564" rx="20" fill="none" stroke="#00ACC1" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="1228" height="548" rx="15" fill="none" stroke="#00ACC1" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+      <circle cx="960" cy="300" r="215" fill="none" stroke="#00ACC1" stroke-opacity="0.28" stroke-width="2"/>
+      <polygon points="960,125 1085,220 1040,425 880,425 835,220" fill="url(#teal)" stroke="#FFFFFF" stroke-width="4"/>
+      <polygon points="960,125 1015,235 960,425 905,235" fill="#B2EBF2" opacity="0.5"/>
+    
+</svg>

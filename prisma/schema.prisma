@@ -1,0 +1,133 @@
+// Reference schema matching the runtime SQLite tables in dev.db.
+// JSON fields are stored as String (JSON.stringify / JSON.parse) so switching to
+// PostgreSQL later requires changing only the provider below.
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Setting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}
+
+model SiteImage {
+  key       String   @id
+  url       String
+  defaultUrl String
+  alt       String
+  label     String
+  updatedAt DateTime @updatedAt
+}
+
+model Slide {
+  id        String   @id
+  titleEn   String
+  titleHi   String
+  subtitleEn String
+  subtitleHi String
+  imageUrl  String
+  ctaLabelEn String
+  ctaLabelHi String
+  ctaLink   String
+  sortOrder Int      @default(0)
+  active    Boolean  @default(true)
+}
+
+model GalleryItem {
+  id        String   @id
+  imageUrl  String
+  captionEn String
+  captionHi String
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+}
+
+model Product {
+  id            String   @id
+  slug          String   @unique
+  category      String
+  nameEn        String
+  nameHi        String
+  descriptionEn String
+  descriptionHi String
+  price         Int
+  stock         Int      @default(10)
+  featured      Boolean  @default(false)
+  active        Boolean  @default(true)
+  certified     Boolean  @default(true)
+  imageUrl      String
+  gallery       String   @default("[]")
+  metadata      String   @default("{}")
+  createdAt     DateTime @default(now())
+}
+
+model YagyaService {
+  id            String   @id
+  slug          String   @unique
+  groupName     String
+  nameEn        String
+  nameHi        String
+  descriptionEn String
+  descriptionHi String
+  price         Int
+  durationEn    String
+  durationHi    String
+  modes         String   @default("[\"home\",\"temple\",\"online\"]")
+  samagriEn     String   @default("[]")
+  samagriHi     String   @default("[]")
+  benefitsEn    String   @default("[]")
+  benefitsHi    String   @default("[]")
+  faqJson       String   @default("[]")
+  imageUrl      String
+  featured      Boolean  @default(false)
+  active        Boolean  @default(true)
+  createdAt     DateTime @default(now())
+}
+
+model Lead {
+  id        String   @id
+  reference String   @unique
+  type      String
+  name      String
+  phone     String
+  details   String   @default("{}")
+  status    String   @default("new")
+  createdAt DateTime @default(now())
+}
+
+model Faq {
+  id         String  @id
+  questionEn String
+  questionHi String
+  answerEn   String
+  answerHi   String
+  sortOrder  Int     @default(0)
+}
+
+model Testimonial {
+  id        String  @id
+  name      String
+  city      String
+  quoteEn   String
+  quoteHi   String
+  photoUrl  String?
+  sortOrder Int     @default(0)
+}
+
+model PanchangCache {
+  cacheKey  String   @id
+  dataJson  String
+  createdAt DateTime @default(now())
+}
+
+model HoroscopeCache {
+  cacheKey  String   @id
+  dataJson  String
+  createdAt DateTime @default(now())
+}

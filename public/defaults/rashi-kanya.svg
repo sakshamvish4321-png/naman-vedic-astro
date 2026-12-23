@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Virgo कन्या">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF6E6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="184" r="184" fill="url(#halo)"/>
+  <rect x="18" y="18" width="364" height="364" rx="20" fill="none" stroke="#26A69A" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="348" height="348" rx="15" fill="none" stroke="#26A69A" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+        <circle cx="200" cy="182" r="96" fill="#26A69A" fill-opacity="0.12" stroke="#26A69A" stroke-width="2.5"/>
+        <circle cx="200" cy="182" r="80" fill="none" stroke="#26A69A" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 5"/>
+        <text x="200" y="210" text-anchor="middle" font-size="82" fill="#26A69A">♍</text>
+        <text x="200" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#1B1B3A">Virgo</text>
+        <text x="200" y="356" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="22" fill="#26A69A">कन्या</text>
+      
+</svg>

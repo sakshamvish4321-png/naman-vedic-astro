@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Vedic Zodiac Wheel">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#FFF1D6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="276" r="276" fill="url(#halo)"/>
+  <rect x="18" y="18" width="764" height="564" rx="20" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="748" height="548" rx="15" fill="none" stroke="#FF9800" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+      <circle cx="400" cy="285" r="185" fill="url(#indigo)"/>
+      <circle cx="400" cy="285" r="172" fill="none" stroke="url(#gold)" stroke-width="3"/>
+      <circle cx="400" cy="285" r="118" fill="none" stroke="url(#gold)" stroke-width="2"/>
+      <circle cx="400" cy="285" r="46" fill="url(#gold)"/>
+      <line x1="518.0" y1="285.0" x2="572.0" y2="285.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="540.1" y="328.5" text-anchor="middle" font-size="20" fill="#FFE082">♈</text><line x1="502.2" y1="344.0" x2="549.0" y2="371.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="502.5" y="393.5" text-anchor="middle" font-size="20" fill="#FFE082">♉</text><line x1="459.0" y1="387.2" x2="486.0" y2="434.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="437.5" y="431.1" text-anchor="middle" font-size="20" fill="#FFE082">♊</text><line x1="400.0" y1="403.0" x2="400.0" y2="457.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="362.5" y="431.1" text-anchor="middle" font-size="20" fill="#FFE082">♋</text><line x1="341.0" y1="387.2" x2="314.0" y2="434.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="297.5" y="393.5" text-anchor="middle" font-size="20" fill="#FFE082">♌</text><line x1="297.8" y1="344.0" x2="251.0" y2="371.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="259.9" y="328.5" text-anchor="middle" font-size="20" fill="#FFE082">♍</text><line x1="282.0" y1="285.0" x2="228.0" y2="285.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="259.9" y="253.5" text-anchor="middle" font-size="20" fill="#FFE082">♎</text><line x1="297.8" y1="226.0" x2="251.0" y2="199.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="297.5" y="188.5" text-anchor="middle" font-size="20" fill="#FFE082">♏</text><line x1="341.0" y1="182.8" x2="314.0" y2="136.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="362.5" y="150.9" text-anchor="middle" font-size="20" fill="#FFE082">♐</text><line x1="400.0" y1="167.0" x2="400.0" y2="113.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="437.5" y="150.9" text-anchor="middle" font-size="20" fill="#FFE082">♑</text><line x1="459.0" y1="182.8" x2="486.0" y2="136.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="502.5" y="188.5" text-anchor="middle" font-size="20" fill="#FFE082">♒</text><line x1="502.2" y1="226.0" x2="549.0" y2="199.0" stroke="#FFD54F" stroke-width="1.5"/>
+                  <text x="540.1" y="253.5" text-anchor="middle" font-size="20" fill="#FFE082">♓</text>
+      <text x="400" y="295" text-anchor="middle" font-family="'Noto Sans Devanagari', Georgia, serif" font-size="30" font-weight="700" fill="#1B1B3A">ॐ</text>
+      <text x="400" y="514" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#1B1B3A" opacity="0.82">Jyotish Chakra</text>
+    
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Navgraha Mandala">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#FFF1D6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="276" r="276" fill="url(#halo)"/>
+  <rect x="18" y="18" width="764" height="564" rx="20" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="748" height="548" rx="15" fill="none" stroke="#FF9800" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+      <circle cx="400" cy="285" r="175" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+      <circle cx="400" cy="285" r="118" fill="none" stroke="#1B1B3A" stroke-opacity="0.22" stroke-width="1.5"/>
+      <circle cx="400" cy="285" r="40" fill="url(#gold)"/>
+      <text x="400" y="294" text-anchor="middle" font-size="14" font-weight="700" fill="#1B1B3A">Surya</text>
+      <circle cx="400.0" cy="139.0" r="26" fill="#B0BEC5" stroke="#FFFFFF" stroke-width="3"/>
+                  <text x="400.0" y="143" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">Chandra</text><circle cx="503.2" cy="181.8" r="26" fill="#E53935" stroke="#FFFFFF" stroke-width="3"/>
+                  <text x="503.2" y="185.8" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">Mangal</text><circle cx="546.0" cy="285.0" r="26" fill="#43A047" stroke="#FFFFFF" stroke-width="3"/>
+                  <text x="546.0" y="289" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">Budh</text><circle cx="503.2" cy="388.2" r="26" fill="#FFB300" stroke="#FFFFFF" stroke-width="3"/>
+                  <text x="503.2" y="392.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">Guru</text><circle cx="400.0" cy="431.0" r="26" fill="#EC407A" stroke="#FFFFFF" stroke-width="3"/>
+                  <text x="400.0" y="435" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">Shukra</text><circle cx="296.8" cy="388.2" r="26" fill="#1B1B3A" stroke="#FFFFFF" stroke-width="3"/>
+                  <text x="296.8" y="392.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">Shani</text><circle cx="254.0" cy="285.0" r="26" fill="#546E7A" stroke="#FFFFFF" stroke-width="3"/>
+                  <text x="254.0" y="289" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">Rahu</text><circle cx="296.8" cy="181.8" r="26" fill="#8D6E63" stroke="#FFFFFF" stroke-width="3"/>
+                  <text x="296.8" y="185.8" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">Ketu</text>
+      <text x="400" y="512" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#1B1B3A" opacity="0.82">Navgraha Shanti</text>
+    
+</svg>

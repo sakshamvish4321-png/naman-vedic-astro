@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Naman Vedic Astro Logo">
+  <defs>
+    <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB300"/>
+      <stop offset="55%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#D86C00"/>
+    </linearGradient>
+    <linearGradient id="lg2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#lg2)"/>
+  <circle cx="64" cy="64" r="49" fill="none" stroke="url(#lg1)" stroke-width="3"/>
+  <circle cx="64" cy="64" r="42" fill="none" stroke="#FFD54F" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <path d="M64 10 L68 20 L60 20 Z M64 118 L68 108 L60 108 Z M10 64 L20 60 L20 68 Z M118 64 L108 60 L108 68 Z" fill="#FFB300"/>
+  <text x="64" y="80" text-anchor="middle" font-family="'Noto Sans Devanagari', Georgia, serif" font-size="56" font-weight="700" fill="url(#lg1)">ॐ</text>
+  <circle cx="64" cy="96" r="3" fill="#4DD0E1"/>
+</svg>

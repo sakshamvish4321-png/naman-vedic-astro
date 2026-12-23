@@ -1,0 +1,6 @@
+{
+  "name": "Naman Vedic Astro",
+  "description": "Vedic astrology, Panchang, Kundali Milan, Janam Kundali, Brihat Kundali, certified remedies, and yagya booking with Swami Naman Maharaj Ji Jyotish.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

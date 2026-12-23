@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Naman Vedic Astro",
+  "short_name": "Naman Astro",
+  "description": "Vedic astrology, Panchang, Kundali Milan, certified remedies, and Yagya booking by Swami Naman Maharaj Ji Jyotish.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFF8EC",
+  "theme_color": "#FF9800",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

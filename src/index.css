@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #ffffff;
+  --bg-ivory: #fff8ec;
+  --bg-cream: #fff3da;
+  --surface-card: rgba(255, 255, 255, 0.88);
+  --surface-solid: #ffffff;
+  --text-primary: #1b1b3a;
+  --text-secondary: #4a4a6a;
+  --text-muted: #6f6f8c;
+  --accent-saffron: #ff9800;
+  --accent-saffron-deep: #e67e00;
+  --accent-gold: #ffb300;
+  --accent-teal: #00acc1;
+  --accent-teal-deep: #00838f;
+  --border-gold: rgba(255, 179, 0, 0.34);
+  --border-subtle: rgba(27, 27, 58, 0.1);
+  --shadow-soft: 0 10px 30px -10px rgba(27, 27, 58, 0.08), 0 4px 12px -4px rgba(255, 152, 0, 0.08);
+  --shadow-card-hover: 0 16px 36px -12px rgba(27, 27, 58, 0.12), 0 6px 16px -4px rgba(255, 152, 0, 0.16);
+  --font-display: "Cormorant Garamond", "Noto Sans Devanagari", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  background-color: var(--bg-ivory);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--bg-canvas) 0%, var(--bg-ivory) 55%, var(--bg-cream) 100%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.frosted-card {
+  background: var(--surface-card);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-gold);
+  box-shadow: var(--shadow-soft);
+}
+
+.frosted-card-hover {
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease;
+}
+
+.frosted-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(255, 152, 0, 0.55);
+}
+
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 179, 0, 0.55), transparent);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes diyaFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes flameFlicker {
+  0%, 100% { opacity: 0.92; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+@keyframes goldDust {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  20% { opacity: 0.45; }
+  80% { opacity: 0.25; }
+  100% { transform: translateY(-48px) translateX(10px); opacity: 0; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 320ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 380ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-diya {
+  animation: diyaFloat 4.5s ease-in-out infinite;
+}
+
+.animate-flame {
+  transform-origin: center bottom;
+  animation: flameFlicker 2.2s ease-in-out infinite;
+}
+
+.gold-dust-particle {
+  position: absolute;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(255, 193, 7, 0.85), rgba(255, 152, 0, 0));
+  pointer-events: none;
+  animation: goldDust 7s ease-in-out infinite;
+}
+
+/* Custom focus rings for accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-saffron);
+  outline-offset: 2px;
+}
+
+/* Smooth reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Clean print layout for Brihat Kundali PDF */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #1b1b3a !important;
+    font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .frosted-card {
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    box-shadow: none !important;
+    border: 1px solid #d4af37 !important;
+    break-inside: avoid;
+  }
+}
+
+.print-only {
+  display: none;
+}
+
+/* Subtle custom scrollbars for horizontal tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

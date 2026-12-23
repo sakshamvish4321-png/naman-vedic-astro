@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" role="img" aria-label="Swami Naman Maharaj Ji Jyotish">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#FFECC7"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="760" fill="url(#bg)"/>
+  <circle cx="320" cy="349.6" r="294.40000000000003" fill="url(#halo)"/>
+  <rect x="18" y="18" width="604" height="724" rx="20" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="588" height="708" rx="15" fill="none" stroke="#FF9800" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+      
+    <circle cx="320" cy="290" r="220" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.6"/>
+    <circle cx="320" cy="290" r="180.39999999999998" fill="none" stroke="#FF9800" stroke-opacity="0.2" stroke-width="1"/>
+    <circle cx="513.6" cy="290.0" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="498.9" cy="364.1" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="456.9" cy="426.9" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="394.1" cy="468.9" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="320.0" cy="483.6" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="245.9" cy="468.9" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="183.1" cy="426.9" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="141.1" cy="364.1" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="126.4" cy="290.0" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="141.1" cy="215.9" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="183.1" cy="153.1" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="245.9" cy="111.1" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="320.0" cy="96.4" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="394.1" cy="111.1" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="456.9" cy="153.1" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="498.9" cy="215.9" r="19.8" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/>
+  
+      <circle cx="320" cy="285" r="148" fill="#FFF3D6" stroke="url(#gold)" stroke-width="4"/>
+      <circle cx="320" cy="285" r="134" fill="none" stroke="#FF9800" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="6 6"/>
+      <!-- Dignified spiritual portrait silhouette placeholder -->
+      <path d="M180 560 C190 450, 240 410, 320 410 C400 410, 450 450, 460 560 Z" fill="#FF9800" stroke="#C77800" stroke-width="2.5"/>
+      <path d="M250 422 L320 495 L390 422" fill="#FFF8EC" stroke="#FFB300" stroke-width="2"/>
+      <circle cx="320" cy="310" r="74" fill="#F2C9A0" stroke="#C77800" stroke-width="2"/>
+      <path d="M258 282 C266 238, 374 238, 382 282 C360 264, 280 264, 258 282 Z" fill="#1B1B3A"/>
+      <path d="M312 276 L320 302 L328 276" fill="none" stroke="#FFFDF5" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="320" cy="292" r="4.5" fill="#D32F2F"/>
+      <path d="M294 316 Q304 310 312 316 M328 316 Q336 310 346 316" fill="none" stroke="#1B1B3A" stroke-width="3" stroke-linecap="round"/>
+      <path d="M300 346 Q320 360 340 346" fill="none" stroke="#8C430E" stroke-width="2.8" stroke-linecap="round"/>
+      <rect x="85" y="590" width="470" height="96" rx="16" fill="#FFFFFF" fill-opacity="0.92" stroke="#FFB300" stroke-width="1.5"/>
+      <text x="320" y="632" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#1B1B3A">Swami Naman Maharaj Ji</text>
+      <text x="320" y="664" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#C77800">Vedic Jyotish &amp; Yagya Acharya</text>
+    
+</svg>

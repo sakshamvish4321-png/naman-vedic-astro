@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Sacred Oil Diya">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#FFF1D6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="276" r="276" fill="url(#halo)"/>
+  <rect x="18" y="18" width="764" height="564" rx="20" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="748" height="548" rx="15" fill="none" stroke="#FF9800" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+      
+    <circle cx="400" cy="290" r="195" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.6"/>
+    <circle cx="400" cy="290" r="159.89999999999998" fill="none" stroke="#FF9800" stroke-opacity="0.2" stroke-width="1"/>
+    <circle cx="571.6" cy="290.0" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="558.5" cy="355.7" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="521.3" cy="411.3" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="465.7" cy="448.5" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="400.0" cy="461.6" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="334.3" cy="448.5" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="278.7" cy="411.3" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="241.5" cy="355.7" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="228.4" cy="290.0" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="241.5" cy="224.3" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="278.7" cy="168.7" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="334.3" cy="131.5" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="400.0" cy="118.4" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="465.7" cy="131.5" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="521.3" cy="168.7" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/><circle cx="558.5" cy="224.3" r="17.6" fill="none" stroke="#FF9800" stroke-opacity="0.32" stroke-width="1.2"/>
+  
+      <path d="M400 140 C432 200, 442 240, 400 268 C358 240, 368 200, 400 140 Z" fill="url(#gold)"/>
+      <path d="M400 175 C418 212, 422 238, 400 256 C378 238, 382 212, 400 175 Z" fill="#FFFDF2"/>
+      <path d="M230 300 Q400 272 570 300 Q555 415 400 420 Q245 415 230 300 Z" fill="#C46A21" stroke="#8C430E" stroke-width="3"/>
+      <ellipse cx="400" cy="300" rx="168" ry="26" fill="#8C430E"/>
+      <ellipse cx="400" cy="300" rx="146" ry="18" fill="#FFB300" opacity="0.55"/>
+      <path d="M270 345 Q400 375 530 345" fill="none" stroke="#FFD54F" stroke-width="3" stroke-dasharray="6 7"/>
+      <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#1B1B3A" opacity="0.82">Divine Light &amp; Guidance</text>
+    
+</svg>

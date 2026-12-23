@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Vastu Purusha Compass">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#FFF1D6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFB300" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#FF9800" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="50%" stop-color="#FF9800"/>
+      <stop offset="100%" stop-color="#C77800"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D5E"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4DD0E1"/>
+      <stop offset="100%" stop-color="#00838F"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="276" r="276" fill="url(#halo)"/>
+  <rect x="18" y="18" width="764" height="564" rx="20" fill="none" stroke="#FF9800" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="26" y="26" width="748" height="548" rx="15" fill="none" stroke="#FF9800" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="5 6"/>
+  
+      <circle cx="400" cy="285" r="180" fill="#FFFFFF" stroke="url(#gold)" stroke-width="4"/>
+      <polygon points="400,120 426,260 400,285 374,260" fill="#00ACC1"/>
+      <polygon points="400,450 426,310 400,285 374,310" fill="#FF9800"/>
+      <polygon points="565,285 426,310 400,285 426,260" fill="#FFB300"/>
+      <polygon points="235,285 374,310 400,285 374,260" fill="#1B1B3A"/>
+      <circle cx="400" cy="285" r="24" fill="#FFFFFF" stroke="#1B1B3A" stroke-width="3"/>
+      <text x="400" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#00838F">N</text>
+      <text x="400" y="492" text-anchor="middle" font-size="20" font-weight="700" fill="#E67E00">S</text>
+      <text x="605" y="292" text-anchor="middle" font-size="20" font-weight="700" fill="#C77800">E</text>
+      <text x="195" y="292" text-anchor="middle" font-size="20" font-weight="700" fill="#1B1B3A">W</text>
+    
+</svg>
