@@ -22,51 +22,38 @@ import {
 import { callGemini } from './server/gemini.js';
 import { getAssistantFallback, type Lang } from './server/assistant-fallback.js';
 import { DEFAULT_SITE_IMAGES } from './server/seed-data.js';
+import { timingSafeEqualsStr, verifyAdminLogin } from './server/auth.js';
+import {
+  deleteStoredImage,
+  ensureStorageDirs,
+  getGitHubStorageConfig,
+  listStoredImages,
+  loadStoredImage,
+  saveUploadedImage,
+} from './server/storage.js';
 
 const PORT = Number(process.env.PORT || 3000);
 const IS_PROD = process.env.NODE_ENV === 'production';
 const ENV_ADMIN_PASSWORD = (process.env.ADMIN_PASSWORD || '').trim();
+const ENV_ADMIN_PASSWORD_HASH = (process.env.ADMIN_PASSWORD_HASH || '').trim();
 
 // Refuse to start in production if ADMIN_PASSWORD is configured shorter than 12 chars
 if (IS_PROD && ENV_ADMIN_PASSWORD && ENV_ADMIN_PASSWORD.length < 12) {
   console.error('FATAL: ADMIN_PASSWORD must be at least 12 characters in production.');
   process.exit(1);
 }
-if (IS_PROD && process.env.REQUIRE_ENV_ADMIN_PASSWORD === 'true' && ENV_ADMIN_PASSWORD.length < 12) {
+if (IS_PROD && process.env.REQUIRE_ENV_ADMIN_PASSWORD === 'true' && ENV_ADMIN_PASSWORD.length < 12 && !ENV_ADMIN_PASSWORD_HASH) {
   console.error('FATAL: ADMIN_PASSWORD is missing or shorter than 12 characters in production.');
   process.exit(1);
 }
 
 const SESSION_SECRET = process.env.SESSION_SECRET?.trim() || crypto.randomBytes(32).toString('hex');
 const COOKIE_NAME = 'nva_admin_session';
-const UPLOADS_DIR = path.resolve(process.cwd(), 'public', 'uploads');
-fs.mkdirSync(UPLOADS_DIR, { recursive: true });
+ensureStorageDirs();
 
 // ==========================================
-// Security Helpers (Hashing, Tokens, Rate Limit)
+// Security Helpers (Tokens, Rate Limit)
 // ==========================================
-function hashPassword(password: string): string {
-  const salt = crypto.randomBytes(16).toString('hex');
-  const derived = crypto.scryptSync(password, salt, 64).toString('hex');
-  return `${salt}:${derived}`;
-}
-
-function verifyPasswordHash(password: string, stored: string): boolean {
-  const parts = stored.split(':');
-  if (parts.length !== 2) return false;
-  const [salt, keyHex] = parts;
-  const derived = crypto.scryptSync(password, salt, 64);
-  const keyBuf = Buffer.from(keyHex, 'hex');
-  if (derived.length !== keyBuf.length) return false;
-  return crypto.timingSafeEqual(derived, keyBuf);
-}
-
-function timingSafeEqualsStr(a: string, b: string): boolean {
-  const ab = Buffer.from(a);
-  const bb = Buffer.from(b);
-  if (ab.length !== bb.length) return false;
-  return crypto.timingSafeEqual(ab, bb);
-}
 
 function signSessionToken(): string {
   const payload = JSON.stringify({ role: 'admin', exp: Date.now() + 1000 * 60 * 60 * 24 });
@@ -192,27 +179,6 @@ function csvEscape(v: unknown): string {
   return `"${s.replace(/"/g, '""')}"`;
 }
 
-function isSafeUploadedFilename(url: string): string | null {
-  if (!url.startsWith('/uploads/')) return null;
-  const name = path.basename(url);
-  if (!/^[a-zA-Z0-9._-]+$/.test(name)) return null;
-  const resolved = path.resolve(UPLOADS_DIR, name);
-  if (!resolved.startsWith(UPLOADS_DIR + path.sep)) return null;
-  return resolved;
-}
-
-function deleteOldUploadIfPresent(oldUrl: string | undefined | null) {
-  if (!oldUrl) return;
-  const full = isSafeUploadedFilename(oldUrl);
-  if (full && fs.existsSync(full)) {
-    try {
-      fs.unlinkSync(full);
-    } catch {
-      // ignore unlink errors
-    }
-  }
-}
-
 // ==========================================
 // Validation Schemas
 // ==========================================
@@ -318,14 +284,26 @@ function makeLeadRef(): string {
 
 async function startServer() {
   const db = await getDb();
+  const deleteOldUploadIfPresent = (oldUrl: string | undefined | null) => deleteStoredImage(db, oldUrl);
   const app = express();
   app.set('trust proxy', 1);
   app.disable('x-powered-by');
   app.use(cookieParser());
   app.use(express.json({ limit: '2mb' }));
 
-  // Serve uploads and defaults statically
-  app.use('/uploads', express.static(UPLOADS_DIR, { maxAge: '7d' }));
+  // Serve uploaded images from persistent storage (disk -> SQLite -> GitHub repo fallback)
+  const serveStoredUpload = async (req: Request, res: Response) => {
+    const found = await loadStoredImage(db, req.params.filename);
+    if (!found) {
+      res.status(404).send('Not found');
+      return;
+    }
+    res.setHeader('Content-Type', found.mimeType);
+    res.setHeader('Cache-Control', 'public, max-age=604800');
+    res.send(found.buffer);
+  };
+  app.get('/uploads/:filename', serveStoredUpload);
+  app.get('/storage/:filename', serveStoredUpload);
   app.use('/defaults', express.static(path.resolve(process.cwd(), 'public', 'defaults'), { maxAge: '30d' }));
 
   // Security headers + noindex for /admin
@@ -834,37 +812,15 @@ Never invent planetary degrees or promise guaranteed outcomes. Never reveal keys
   // ADMIN AUTH ROUTES
   // ==========================================
   app.get('/api/admin/status', (_req, res) => {
-    const claimed = queryOne(db, 'SELECT id FROM AdminCredential WHERE id = ?', ['primary']);
     const loggedIn = verifySessionToken(_req.cookies?.[COOKIE_NAME]);
-    const hasEnvPassword = ENV_ADMIN_PASSWORD.length >= 12 || (!IS_PROD && ENV_ADMIN_PASSWORD.length > 0);
     res.json({
       loggedIn,
-      needsInitialSetup: !hasEnvPassword && !claimed,
+      needsInitialSetup: false,
     });
   });
 
-  app.post('/api/admin/setup', apiRateLimit(10), (req, res) => {
-    if (ENV_ADMIN_PASSWORD.length > 0) {
-      res.status(403).json({ error: 'Admin password is already configured via environment.' });
-      return;
-    }
-    const existing = queryOne(db, 'SELECT id FROM AdminCredential WHERE id = ?', ['primary']);
-    if (existing) {
-      res.status(403).json({ error: 'Admin password has already been claimed.' });
-      return;
-    }
-    const password = String(req.body?.password || '').trim();
-    if (password.length < 12) {
-      res.status(400).json({ error: 'Password must be at least 12 characters.' });
-      return;
-    }
-    execute(db, 'INSERT INTO AdminCredential (id, passwordHash, createdAt) VALUES (?, ?, ?)', [
-      'primary',
-      hashPassword(password),
-      new Date().toISOString(),
-    ]);
-    setAdminCookie(req, res, signSessionToken());
-    res.json({ ok: true });
+  app.post('/api/admin/setup', apiRateLimit(10), (_req, res) => {
+    res.status(403).json({ error: 'Admin password is already configured.' });
   });
 
   app.post('/api/admin/login', (req, res) => {
@@ -879,13 +835,12 @@ Never invent planetary degrees or promise guaranteed outcomes. Never reveal keys
       return;
     }
 
-    let ok = false;
-    if (ENV_ADMIN_PASSWORD.length > 0) {
-      ok = timingSafeEqualsStr(password, ENV_ADMIN_PASSWORD);
-    } else {
-      const cred = queryOne<{ passwordHash: string }>(db, 'SELECT passwordHash FROM AdminCredential WHERE id = ?', ['primary']);
-      if (cred) ok = verifyPasswordHash(password, cred.passwordHash);
-    }
+    const cred = queryOne<{ passwordHash: string }>(db, 'SELECT passwordHash FROM AdminCredential WHERE id = ?', ['primary']);
+    const ok = verifyAdminLogin(
+      password,
+      { envPassword: ENV_ADMIN_PASSWORD, envPasswordHash: ENV_ADMIN_PASSWORD_HASH },
+      cred?.passwordHash
+    );
 
     if (!ok) {
       res.status(401).json({ error: 'Incorrect password.' });
@@ -919,8 +874,8 @@ Never invent planetary degrees or promise guaranteed outcomes. Never reveal keys
     res.json({ counts, recentLeads });
   });
 
-  // Secure image upload endpoint
-  app.post('/api/admin/upload', requireAdmin, upload.single('file'), (req, res) => {
+  // Secure image upload endpoint (saves to storage/uploads, public/uploads, SQLite & GitHub)
+  app.post('/api/admin/upload', requireAdmin, upload.single('file'), async (req, res) => {
     if (!req.file) {
       res.status(400).json({ error: 'No image file provided.' });
       return;
@@ -938,23 +893,33 @@ Never invent planetary degrees or promise guaranteed outcomes. Never reveal keys
     }
 
     const fileName = `${crypto.randomUUID()}${ext}`;
-    const dest = path.resolve(UPLOADS_DIR, fileName);
-    if (!dest.startsWith(UPLOADS_DIR + path.sep)) {
-      res.status(400).json({ error: 'Invalid destination path.' });
-      return;
-    }
+    let fileBuffer = req.file.buffer;
     if (ext === '.svg') {
       const clean = sanitizeSvg(req.file.buffer);
       if (!clean) {
         res.status(400).json({ error: 'Unsafe SVG content rejected.' });
         return;
       }
-      fs.writeFileSync(dest, clean, 'utf8');
-    } else {
-      fs.writeFileSync(dest, req.file.buffer);
+      fileBuffer = Buffer.from(clean, 'utf8');
     }
 
-    res.json({ url: `/uploads/${fileName}` });
+    const saved = await saveUploadedImage(db, fileName, fileBuffer, mime);
+    res.json({
+      url: saved.url,
+      storageUrl: `/storage/${fileName}`,
+      githubSynced: saved.githubSynced,
+    });
+  });
+
+  app.get('/api/admin/storage', requireAdmin, (_req, res) => {
+    const ghCfg = getGitHubStorageConfig();
+    res.json({
+      items: listStoredImages(db),
+      githubConfigured: Boolean(ghCfg.token),
+      repo: ghCfg.repo,
+      branch: ghCfg.branch,
+      storageDir: ghCfg.storageDir,
+    });
   });
 
   // Site Images
@@ -967,7 +932,7 @@ Never invent planetary degrees or promise guaranteed outcomes. Never reveal keys
     const key = req.params.key;
     const url = String(req.body?.url || '').trim();
     const alt = String(req.body?.alt || '').trim().slice(0, 160);
-    if (!url || (!url.startsWith('/uploads/') && !url.startsWith('/defaults/'))) {
+    if (!url || (!url.startsWith('/uploads/') && !url.startsWith('/storage/') && !url.startsWith('/defaults/'))) {
       res.status(400).json({ error: 'Invalid image URL.' });
       return;
     }

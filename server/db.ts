@@ -152,6 +152,14 @@ CREATE TABLE IF NOT EXISTS AdminCredential (
   passwordHash TEXT NOT NULL,
   createdAt TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS UploadedImage (
+  fileName TEXT PRIMARY KEY,
+  mimeType TEXT NOT NULL,
+  dataBase64 TEXT NOT NULL,
+  sizeBytes INTEGER NOT NULL DEFAULT 0,
+  createdAt TEXT NOT NULL
+);
 `;
 
 export function seedDatabase(db: Database) {

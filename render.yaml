@@ -10,3 +10,11 @@ services:
         value: production
       - key: SESSION_SECRET
         generateValue: true
+      - key: GITHUB_REPO
+        value: sakshamvish4321-png/naman-vedic-astro
+      - key: GITHUB_BRANCH
+        value: main
+      - key: GITHUB_STORAGE_DIR
+        value: storage/uploads
+      - key: GITHUB_TOKEN
+        sync: false

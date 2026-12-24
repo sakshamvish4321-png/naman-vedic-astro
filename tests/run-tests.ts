@@ -10,6 +10,8 @@ import {
   calculateVastu,
   getLahiriAyanamsa,
 } from '../server/astrology.js';
+import { hashPassword, verifyAdminLogin, verifyPasswordHash } from '../server/auth.js';
+import { sanitizeUploadFilename } from '../server/storage.js';
 
 let passed = 0;
 function test(name: string, fn: () => void) {
@@ -83,6 +85,29 @@ test('Numerology and Vastu produce valid outputs', () => {
 
   const v = calculateVastu({ propertyType: 'home', entrance: 'E', rooms: { kitchen: 'SE', poojaRoom: 'NE' } });
   assert.ok(v.score >= 25 && v.score <= 98);
+});
+
+// 7. Admin auth & storage filename validation
+test('Admin login rejects arbitrary passwords and verifies scrypt hashes', () => {
+  const emptyCfg = { envPassword: '', envPasswordHash: '' };
+  assert.equal(verifyAdminLogin('', emptyCfg), false);
+  assert.equal(verifyAdminLogin('random-password-1234', emptyCfg), false);
+  assert.equal(verifyAdminLogin('123456789012', emptyCfg), false);
+
+  const customHash = hashPassword('StrongCustomPass#2026');
+  assert.equal(verifyPasswordHash('StrongCustomPass#2026', customHash), true);
+  assert.equal(verifyPasswordHash('WrongPass#2026', customHash), false);
+  assert.equal(verifyAdminLogin('StrongCustomPass#2026', { envPassword: '', envPasswordHash: customHash }), true);
+  assert.equal(verifyAdminLogin('WrongPass#2026', { envPassword: '', envPasswordHash: customHash }), false);
+});
+
+test('Storage filename sanitizer blocks traversal and non-image extensions', () => {
+  assert.equal(sanitizeUploadFilename('photo-123.png'), 'photo-123.png');
+  assert.equal(sanitizeUploadFilename('banner.webp'), 'banner.webp');
+  assert.equal(sanitizeUploadFilename('../secret.png'), 'secret.png');
+  assert.equal(sanitizeUploadFilename('.gitkeep'), null);
+  assert.equal(sanitizeUploadFilename('shell.sh'), null);
+  assert.equal(sanitizeUploadFilename('bad name.png'), null);
 });
 
 console.log(`\nAll ${passed} unit tests passed.`);
